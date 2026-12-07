@@ -39,6 +39,8 @@
 		AB0FFB8D172B98B500400B2B /* libeditor.a in Frameworks */ = {isa = PBXBuildFile; fileRef = AB0FFB6C172B981400400B2B /* libeditor.a */; };
 		AB0FFB8E172B98B500400B2B /* libeditorsupp.a in Frameworks */ = {isa = PBXBuildFile; fileRef = AB0FFB6E172B981400400B2B /* libeditorsupp.a */; };
 		AB1DE7F610199FD200657779 /* GameListSource.m in Sources */ = {isa = PBXBuildFile; fileRef = AB1DE7F510199FD200657779 /* GameListSource.m */; };
+		AB1EE09A30C774EF004248F1 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AB1EE09930C774EF004248F1 /* UniformTypeIdentifiers.framework */; };
+		AB1EE09B30C774F6004248F1 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AB1EE09930C774EF004248F1 /* UniformTypeIdentifiers.framework */; };
 		AB23F52017355B2B002B565F /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AB23F51F17355B2B002B565F /* AudioToolbox.framework */; };
 		AB23F54517355B72002B565F /* AudioUnit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AB2EA11F1012195E00DD2F1F /* AudioUnit.framework */; };
 		AB2EA109101215AE00DD2F1F /* sounds.c in Sources */ = {isa = PBXBuildFile; fileRef = AB2EA108101215AE00DD2F1F /* sounds.c */; };
@@ -252,6 +254,7 @@
 /* Begin PBXFileReference section */
 		AB1DE7F410199FD200657779 /* GameListSource.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GameListSource.h; sourceTree = "<group>"; };
 		AB1DE7F510199FD200657779 /* GameListSource.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GameListSource.m; sourceTree = "<group>"; };
+		AB1EE09930C774EF004248F1 /* UniformTypeIdentifiers.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UniformTypeIdentifiers.framework; path = System/Library/Frameworks/UniformTypeIdentifiers.framework; sourceTree = SDKROOT; };
 		AB23F51F17355B2B002B565F /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = /System/Library/Frameworks/AudioToolbox.framework; sourceTree = "<absolute>"; };
 		AB2EA0F21012147800DD2F1F /* jfaudiolib.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = jfaudiolib.xcodeproj; path = ../jfaudiolib/jfaudiolib.xcodeproj; sourceTree = SOURCE_ROOT; };
 		AB2EA108101215AE00DD2F1F /* sounds.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = sounds.c; sourceTree = "<group>"; };
@@ -332,6 +335,7 @@
 				AB0FFB85172B98A400400B2B /* libjfaudiolib.a in Frameworks */,
 				ABD769040A73CBDE006C27C1 /* SDL2.framework in Frameworks */,
 				ABD769310A73CE6D006C27C1 /* AppKit.framework in Frameworks */,
+				AB1EE09A30C774EF004248F1 /* UniformTypeIdentifiers.framework in Frameworks */,
 				AB23F52017355B2B002B565F /* AudioToolbox.framework in Frameworks */,
 				AB23F54517355B72002B565F /* AudioUnit.framework in Frameworks */,
 			);
@@ -341,6 +345,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AB1EE09B30C774F6004248F1 /* UniformTypeIdentifiers.framework in Frameworks */,
 				AB0FFB8C172B98B500400B2B /* libengine.a in Frameworks */,
 				AB0FFB8D172B98B500400B2B /* libeditor.a in Frameworks */,
 				AB0FFB8E172B98B500400B2B /* libeditorsupp.a in Frameworks */,
@@ -377,6 +382,14 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		AB1EE09830C774EF004248F1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				AB1EE09930C774EF004248F1 /* UniformTypeIdentifiers.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		AB69BCF30A73C1A800F3DCB8 = {
 			isa = PBXGroup;
 			children = (
@@ -388,6 +401,7 @@
 				AB81F9452590B9DE00306B8E /* Common.xcconfig */,
 				AB69BD060A73C21E00F3DCB8 /* Products */,
 				ABD769020A73CBC0006C27C1 /* Linked Frameworks */,
+				AB1EE09830C774EF004248F1 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -884,7 +898,7 @@
 					../jfbuild/include,
 					../jfaudiolib/include,
 				);
-				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
 				ONLY_ACTIVE_ARCH = YES;
 				WARNING_CFLAGS = (
 					"-W",
@@ -922,7 +936,7 @@
 					../jfbuild/include,
 					../jfaudiolib/include,
 				);
-				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
 				WARNING_CFLAGS = (
 					"-W",
 					"-Wall",
