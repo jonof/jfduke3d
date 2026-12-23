@@ -840,7 +840,7 @@ int32 CONFIG_GetMapBestTime(char *mapname)
     p = strrchr(m, '/');
     if (!p) p = strrchr(m, '\\');
     if (p) strcpy(m, p);
-    for (p=m;*p;p++) *p = tolower(*p);
+    for (p=m;*p;p++) *p = tolower((unsigned char)*p);
     
     if (!setupread) return -1;
     if (scripthandle < 0) return -1;
@@ -857,7 +857,7 @@ int32 CONFIG_SetMapBestTime(char *mapname, int32 tm)
     p = strrchr(m, '/');
     if (!p) p = strrchr(m, '\\');
     if (p) strcpy(m, p);
-    for (p=m;*p;p++) *p = tolower(*p);
+    for (p=m;*p;p++) *p = tolower((unsigned char)*p);
     
     if (scripthandle < 0) scripthandle = SCRIPT_Init(setupfilename);
     if (scripthandle < 0) return -1;

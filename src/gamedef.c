@@ -227,7 +227,7 @@ char ispecial(char c)
 
 char isaltok(char c)
 {
-    return ( isalnum(c) || c == '{' || c == '}' || c == '/' || c == '*' || c == '-' || c == '_' || c == '.');
+    return ( isalnum((unsigned char)c) || c == '{' || c == '}' || c == '/' || c == '*' || c == '-' || c == '_' || c == '.');
 }
 
 void getglobalz(short i)
@@ -321,7 +321,7 @@ void getlabel(void)
 {
     int i;
 
-    while( isalnum(*textptr) == 0 )
+    while( isalnum((unsigned char)*textptr) == 0 )
     {
         if(*textptr == 0x0a) line_number++;
         textptr++;
@@ -468,7 +468,7 @@ int transnum(int type)
         }
     }
 
-    if( isdigit(*textptr) == 0 && *textptr != '-')
+    if( isdigit((unsigned char)*textptr) == 0 && *textptr != '-')
     {
         buildprintf("  * ERROR!(L%d %s) Parameter '%s' is undefined.\n",line_number,compilefile,buf);
         error++;
@@ -1266,7 +1266,7 @@ char parsecommand(void)
 
             while( *textptr != 0x0a && *textptr != 0x0d && *textptr != 0 )      // JBF 20040127: end of file checked
             {
-                volume_names[j][i] = toupper(*textptr);
+                volume_names[j][i] = toupper((unsigned char)*textptr);
                 textptr++,i++;
                 if(i >= 32)
                 {
@@ -1297,7 +1297,7 @@ char parsecommand(void)
 
             while( *textptr != 0x0a && *textptr != 0x0d && *textptr != 0 )      // JBF 20040127: end of file checked
             {
-                skill_names[j][i] = toupper(*textptr);
+                skill_names[j][i] = toupper((unsigned char)*textptr);
                 textptr++,i++;
                 if(i >= 32)
                 {
@@ -1371,7 +1371,7 @@ char parsecommand(void)
 
             while( *textptr != 0x0a && *textptr != 0x0d && *textptr != 0 )      // JBF 20040127: end of file checked
             {
-                level_names[j*11+k][i] = toupper(*textptr);
+                level_names[j*11+k][i] = toupper((unsigned char)*textptr);
                 textptr++,i++;
                 if(i >= 32)
                 {

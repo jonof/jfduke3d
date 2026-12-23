@@ -782,7 +782,7 @@ int menutext(int x,int y,short s,short p,const char *t)
             if(*(t+i) >= '0' && *(t+i) <= '9')
                 ac = *(t+i) - '0' + BIGALPHANUM-10;
             else if(*(t+i) >= 'a' && *(t+i) <= 'z')
-                ac = toupper(*(t+i)) - 'A' + BIGALPHANUM;
+                ac = toupper((unsigned char)*(t+i)) - 'A' + BIGALPHANUM;
             else if(*(t+i) >= 'A' && *(t+i) <= 'Z')
                 ac = *(t+i) - 'A' + BIGALPHANUM;
             else switch(*(t+i))
@@ -832,7 +832,7 @@ int menutext(int x,int y,short s,short p,const char *t)
         if(*t >= '0' && *t <= '9')
             ac = *t - '0' + BIGALPHANUM-10;
         else if(*t >= 'a' && *t <= 'z')
-            ac = toupper(*t) - 'A' + BIGALPHANUM;
+            ac = toupper((unsigned char)*t) - 'A' + BIGALPHANUM;
         else if(*t >= 'A' && *t <= 'Z')
             ac = *t - 'A' + BIGALPHANUM;
         else switch(*t)

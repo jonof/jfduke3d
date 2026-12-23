@@ -295,7 +295,7 @@ static int osdcmd_spawn(const osdfuncparm_t *parm)
             set |= 1;
             // fall through
         case 1: // tile number
-            if (isdigit(parm->parms[0][0])) {
+            if (isdigit((unsigned char)parm->parms[0][0])) {
                 picnum = (unsigned short)atoi(parm->parms[0]);
             } else {
                 int i,j;

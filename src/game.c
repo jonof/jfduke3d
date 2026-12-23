@@ -347,7 +347,7 @@ int minitext(int x,int y,const char *t,unsigned char p,short sb)
 
     while(*t)
     {
-        ch = Btoupper(*t);
+        ch = Btoupper((unsigned char)*t);
         if(ch == 32) {x+=5;t++;continue;}
         else ac = ch - '!' + MINIFONT;
 
@@ -370,7 +370,7 @@ int minitextshade(int x,int y,const char *t,signed char s,unsigned char p,short 
 
     while(*t)
     {
-        ch = Btoupper(*t);
+        ch = Btoupper((unsigned char)*t);
         if(ch == 32) {x+=5;t++;continue;}
         else ac = ch - '!' + MINIFONT;
 
@@ -6000,7 +6000,7 @@ void cheats(void)
     {
        while (KB_KeyWaiting())
        {
-          ch = Btolower(KB_Getch());
+          ch = Btolower((unsigned char)KB_Getch());
 
           if( !( (ch >= 'a' && ch <= 'z') || (ch >= '0' && ch <= '9') ) )
           {
@@ -7596,7 +7596,7 @@ void getnames(void)
      int i,l;
 
      for(i=0;myname[i] && i < (int)sizeof(ud.user_name[0])-1;i++)
-          ud.user_name[myconnectindex][i] = Btoupper(myname[i]);
+          ud.user_name[myconnectindex][i] = Btoupper((unsigned char)myname[i]);
      ud.user_name[myconnectindex][i] = 0;
 
      if(numplayers > 1)
