@@ -22,7 +22,7 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           submodules: true
       - name: Install dependencies
@@ -55,7 +55,7 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           submodules: true
       - name: Setup MSVC
@@ -78,11 +78,19 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           submodules: true
+      - name: Cache Xiph and SDL artifacts
+        uses: actions/cache@v6
+        with:
+          path: |
+            jfaudiolib/third-party/osx/*.tar.gz
+            jfbuild/xcode/frameworks
+          key: third-party-osx-${{ hashfiles('jfaudiolib/third-party/osx/build.sh', 'jfbuild/xcode/fetch-sdl.sh') }}
       - name: Build
         run: |
           set -xe
           cd $GITHUB_WORKSPACE/xcode
+          xcodebuild -project duke3d.xcodeproj -scheme fetch-deps
           xcodebuild -project duke3d.xcodeproj -target all

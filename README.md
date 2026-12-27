@@ -19,9 +19,9 @@ Minimum system requirements
   * PowerPC 32-bit (big-endian)
   * ARM 32-bit hard-float, 64-bit
 * A modern operating system:
-  * Linux, BSD, possibly other systems supported by [SDL 2.0](http://libsdl.org/).
-  * macOS 10.15+
-  * Windows Vista, 7, 8/10+
+  * Linux, BSD, possibly other systems supported by [SDL 2 or SDL 3](http://libsdl.org/).
+  * macOS 12+
+  * Windows Vista, 7, 8/10/11+
 * Optional: 3D acceleration with OpenGL 2.0 or OpenGL ES 2.0 capable hardware.
 
 You will require game data from an original release of Duke Nukem 3D. Refer to [the
@@ -39,14 +39,21 @@ Now, based on your chosen OS and compiler:
 ### Linux and BSD
 
 1. Install the compiler toolchain and SDL2 development packages, e.g.
-   * Debian 9: `sudo apt-get install build-essential libsdl2-dev`
-   * FreeBSD 11: `sudo pkg install gmake sdl2 pkgconf`
+   * Debian 9: (as root) `apt-get install build-essential libsdl2-dev`
+   * FreeBSD 15: (as root) `pkg install gmake sdl2 mesa-libs libglvnd pkgconf`
+   * NetBSD 11: (as root) `pkgin install gmake SDL2 MesaLib pkgconf`
+   * OpenBSD 8: (as root) `pkg_add gmake sdl2`
+   * Haiku: using HaikuDepot, enable 'Develop packages' in the Show menu and install the `libsdl2` and `libsdl2_devel` packages.
+
+   Where available, SDL3 may be used instead.
 2. Install optional sound support development packages.
    * Debian 9: `sudo apt-get install libvorbis-dev libfluidsynth-dev`
-   * FreeBSD 11: `sudo pkg install libvorbis fluidsynth`
+   * FreeBSD 15: `sudo pkg install libvorbis fluidsynth`
 3. Install GTK+ 3 development packages if you want launch windows and editor file choosers, e.g.
-   * Debian 9: `sudo apt-get install libgtk-3-dev`
-   * FreeBSD 11: `sudo pkg install gtk3`
+   * Debian 9: (as root) `apt-get install libgtk-3-dev`
+   * FreeBSD 15: (as root) `pkg install gtk3`
+   * NetBSD 11: (as root) `pkgin install gtk3+`
+   * OpenBSD 8: (as root) `pkg_add gtk+3`
 4. Open a terminal, change into the source code directory, and compile the game with: `make` or `gmake` (BSD)
 5. Assuming that was successful, run the game with: `./duke3d`
 
@@ -56,7 +63,7 @@ Now, based on your chosen OS and compiler:
 2. Open _duke3d.xcodeproj_ from within the JFDuke3D source code's _xcode_ folder.
 3. Select the 'JFDuke3D' target and then from the Product menu choose Run.
 
-The _jfbuild_ submodule will automatically download the SDL2 framework upon first build.
+The _jfbuild_ submodule will automatically download the SDL3 framework upon first build.
 
 ### Windows using Microsoft Visual C++ 2015 (or newer) and NMAKE
 

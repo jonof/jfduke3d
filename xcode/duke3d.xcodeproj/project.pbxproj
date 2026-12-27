@@ -62,8 +62,8 @@
 		AB7AF6151BE46EDC00935B15 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AB7AF6141BE46EDC00935B15 /* Images.xcassets */; };
 		AB7EA5DB2B76550500F0EEA3 /* version.c in Sources */ = {isa = PBXBuildFile; fileRef = AB7EA5DA2B76550500F0EEA3 /* version.c */; };
 		AB7EA5DC2B76550500F0EEA3 /* version.c in Sources */ = {isa = PBXBuildFile; fileRef = AB7EA5DA2B76550500F0EEA3 /* version.c */; };
-		ABB4AAD20C64BD9E00F28920 /* SDL2.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = ABD769030A73CBDE006C27C1 /* SDL2.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
-		ABB4AAD70C64BDC400F28920 /* SDL2.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = ABD769030A73CBDE006C27C1 /* SDL2.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		ABB4AAD20C64BD9E00F28920 /* SDL3.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = ABD769030A73CBDE006C27C1 /* SDL3.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		ABB4AAD70C64BDC400F28920 /* SDL3.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = ABD769030A73CBDE006C27C1 /* SDL3.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		ABD2DF2621A582F500BDB555 /* gamecontrollerdb.txt in Resources */ = {isa = PBXBuildFile; fileRef = ABD2DF2521A582DD00BDB555 /* gamecontrollerdb.txt */; };
 		ABD2DF2721A582FD00BDB555 /* gamecontrollerdb.txt in Resources */ = {isa = PBXBuildFile; fileRef = ABD2DF2521A582DD00BDB555 /* gamecontrollerdb.txt */; };
 		ABD768EC0A73CB63006C27C1 /* animlib.c in Sources */ = {isa = PBXBuildFile; fileRef = ABD768DA0A73CB63006C27C1 /* animlib.c */; };
@@ -74,13 +74,13 @@
 		ABD768F10A73CB63006C27C1 /* mouse.c in Sources */ = {isa = PBXBuildFile; fileRef = ABD768E50A73CB63006C27C1 /* mouse.c */; };
 		ABD768F20A73CB63006C27C1 /* scriplib.c in Sources */ = {isa = PBXBuildFile; fileRef = ABD768E70A73CB63006C27C1 /* scriplib.c */; };
 		ABD768F30A73CB63006C27C1 /* util_lib.c in Sources */ = {isa = PBXBuildFile; fileRef = ABD768EA0A73CB63006C27C1 /* util_lib.c */; };
-		ABD769040A73CBDE006C27C1 /* SDL2.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ABD769030A73CBDE006C27C1 /* SDL2.framework */; };
+		ABD769040A73CBDE006C27C1 /* SDL3.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = ABD769030A73CBDE006C27C1 /* SDL3.xcframework */; };
 		ABD769180A73CDF6006C27C1 /* StartupWinController.m in Sources */ = {isa = PBXBuildFile; fileRef = ABD769170A73CDF6006C27C1 /* StartupWinController.m */; };
 		ABD769310A73CE6D006C27C1 /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ABD769300A73CE6D006C27C1 /* AppKit.framework */; };
 		ABD769730A73D164006C27C1 /* startwin.editor.nib in Resources */ = {isa = PBXBuildFile; fileRef = ABD769700A73D164006C27C1 /* startwin.editor.nib */; };
 		ABD769750A73D17A006C27C1 /* astub.c in Sources */ = {isa = PBXBuildFile; fileRef = ABD769740A73D17A006C27C1 /* astub.c */; };
 		ABD76A1F0A73D1A5006C27C1 /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ABD769300A73CE6D006C27C1 /* AppKit.framework */; };
-		ABD76A200A73D1A6006C27C1 /* SDL2.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ABD769030A73CBDE006C27C1 /* SDL2.framework */; };
+		ABD76A200A73D1A6006C27C1 /* SDL3.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = ABD769030A73CBDE006C27C1 /* SDL3.xcframework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -233,7 +233,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
-				ABB4AAD70C64BDC400F28920 /* SDL2.framework in Embed Frameworks */,
+				ABB4AAD70C64BDC400F28920 /* SDL3.xcframework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -244,7 +244,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
-				ABB4AAD20C64BD9E00F28920 /* SDL2.framework in Embed Frameworks */,
+				ABB4AAD20C64BD9E00F28920 /* SDL3.xcframework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -302,7 +302,7 @@
 		ABD768E90A73CB63006C27C1 /* types.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = types.h; sourceTree = "<group>"; };
 		ABD768EA0A73CB63006C27C1 /* util_lib.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = util_lib.c; sourceTree = "<group>"; };
 		ABD768EB0A73CB63006C27C1 /* util_lib.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = util_lib.h; sourceTree = "<group>"; };
-		ABD769030A73CBDE006C27C1 /* SDL2.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SDL2.framework; path = ../jfbuild/xcode/frameworks/SDL2.framework; sourceTree = SOURCE_ROOT; };
+		ABD769030A73CBDE006C27C1 /* SDL3.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = SDL3.xcframework; path = ../jfbuild/xcode/frameworks/SDL3.xcframework; sourceTree = SOURCE_ROOT; };
 		ABD769170A73CDF6006C27C1 /* StartupWinController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = StartupWinController.m; sourceTree = "<group>"; };
 		ABD769300A73CE6D006C27C1 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = /System/Library/Frameworks/AppKit.framework; sourceTree = "<absolute>"; };
 		ABD7695E0A73D116006C27C1 /* Build Editor for JFDuke3D.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Build Editor for JFDuke3D.app"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -333,7 +333,7 @@
 			files = (
 				AB0FFB84172B989100400B2B /* libengine.a in Frameworks */,
 				AB0FFB85172B98A400400B2B /* libjfaudiolib.a in Frameworks */,
-				ABD769040A73CBDE006C27C1 /* SDL2.framework in Frameworks */,
+				ABD769040A73CBDE006C27C1 /* SDL3.xcframework in Frameworks */,
 				ABD769310A73CE6D006C27C1 /* AppKit.framework in Frameworks */,
 				AB1EE09A30C774EF004248F1 /* UniformTypeIdentifiers.framework in Frameworks */,
 				AB23F52017355B2B002B565F /* AudioToolbox.framework in Frameworks */,
@@ -350,7 +350,7 @@
 				AB0FFB8D172B98B500400B2B /* libeditor.a in Frameworks */,
 				AB0FFB8E172B98B500400B2B /* libeditorsupp.a in Frameworks */,
 				ABD76A1F0A73D1A5006C27C1 /* AppKit.framework in Frameworks */,
-				ABD76A200A73D1A6006C27C1 /* SDL2.framework in Frameworks */,
+				ABD76A200A73D1A6006C27C1 /* SDL3.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -519,7 +519,7 @@
 				AB2EA11F1012195E00DD2F1F /* AudioUnit.framework */,
 				AB23F51F17355B2B002B565F /* AudioToolbox.framework */,
 				ABD769300A73CE6D006C27C1 /* AppKit.framework */,
-				ABD769030A73CBDE006C27C1 /* SDL2.framework */,
+				ABD769030A73CBDE006C27C1 /* SDL3.xcframework */,
 			);
 			name = "Linked Frameworks";
 			sourceTree = "<group>";
