@@ -276,14 +276,16 @@ void playmusic(char *fn)
     ext = strrchr(fn, '.');
     if (ext && !strcasecmp(ext, ".mid")) {
         // We've been asked to load a midi file, but first let's see if there's an
-        // ogg version with the same base name lying around in various arrangements.
+        // ogg or wav version with the same base name lying around in various arrangements.
+        static const char *exts[] = { "ogg", "wav" };
         size_t testsz = 6 + strlen(fn) + 5; // "music/" + fn + ".ogg\0"
         char *testfn = (char *)malloc(testsz);
         if (testfn) {
-            for (int alt=0; alt<4 && fp<0; alt++) {
-                if (alt == 0) snprintf(testfn, testsz, "%.*s.ogg", (int)(ext-fn), fn);
-                else if (alt == 2) snprintf(testfn, testsz, "music/%.*s.ogg", (int)(ext-fn), fn);
-                if (alt == 1 || alt == 3) strlwr(testfn);
+            for (int alt=0; alt<8 && fp<0; alt++) {
+                const char *testext = exts[alt>>2];
+                if ((alt&3) == 0) snprintf(testfn, testsz, "%.*s.%s", (int)(ext-fn), fn, testext);
+                else if ((alt&3) == 2) snprintf(testfn, testsz, "music/%.*s.%s", (int)(ext-fn), fn, testext);
+                if (alt&1) strlwr(testfn);
                 fp = kopen4load(testfn, 0);
             }
             free(testfn);
