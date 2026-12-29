@@ -58,7 +58,7 @@
 		AB69BD2D0A73C36100F3DCB8 /* premap.c in Sources */ = {isa = PBXBuildFile; fileRef = AB69BD1D0A73C36100F3DCB8 /* premap.c */; };
 		AB69BD2E0A73C36100F3DCB8 /* rts.c in Sources */ = {isa = PBXBuildFile; fileRef = AB69BD1E0A73C36100F3DCB8 /* rts.c */; };
 		AB69BD2F0A73C36100F3DCB8 /* sector.c in Sources */ = {isa = PBXBuildFile; fileRef = AB69BD1F0A73C36100F3DCB8 /* sector.c */; };
-		AB69BD370A73C3EC00F3DCB8 /* startwin.game.nib in Resources */ = {isa = PBXBuildFile; fileRef = AB69BD340A73C3EC00F3DCB8 /* startwin.game.nib */; };
+		AB69BD370A73C3EC00F3DCB8 /* startwin.game.xib in Resources */ = {isa = PBXBuildFile; fileRef = AB69BD340A73C3EC00F3DCB8 /* startwin.game.xib */; };
 		AB7AF6151BE46EDC00935B15 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AB7AF6141BE46EDC00935B15 /* Images.xcassets */; };
 		AB7EA5DB2B76550500F0EEA3 /* version.c in Sources */ = {isa = PBXBuildFile; fileRef = AB7EA5DA2B76550500F0EEA3 /* version.c */; };
 		AB7EA5DC2B76550500F0EEA3 /* version.c in Sources */ = {isa = PBXBuildFile; fileRef = AB7EA5DA2B76550500F0EEA3 /* version.c */; };
@@ -77,7 +77,7 @@
 		ABD769040A73CBDE006C27C1 /* SDL3.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = ABD769030A73CBDE006C27C1 /* SDL3.xcframework */; };
 		ABD769180A73CDF6006C27C1 /* StartupWinController.m in Sources */ = {isa = PBXBuildFile; fileRef = ABD769170A73CDF6006C27C1 /* StartupWinController.m */; };
 		ABD769310A73CE6D006C27C1 /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ABD769300A73CE6D006C27C1 /* AppKit.framework */; };
-		ABD769730A73D164006C27C1 /* startwin.editor.nib in Resources */ = {isa = PBXBuildFile; fileRef = ABD769700A73D164006C27C1 /* startwin.editor.nib */; };
+		ABD769730A73D164006C27C1 /* startwin.editor.xib in Resources */ = {isa = PBXBuildFile; fileRef = ABD769700A73D164006C27C1 /* startwin.editor.xib */; };
 		ABD769750A73D17A006C27C1 /* astub.c in Sources */ = {isa = PBXBuildFile; fileRef = ABD769740A73D17A006C27C1 /* astub.c */; };
 		ABD76A1F0A73D1A5006C27C1 /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ABD769300A73CE6D006C27C1 /* AppKit.framework */; };
 		ABD76A200A73D1A6006C27C1 /* SDL3.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = ABD769030A73CBDE006C27C1 /* SDL3.xcframework */; };
@@ -274,7 +274,7 @@
 		AB69BD1D0A73C36100F3DCB8 /* premap.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = premap.c; sourceTree = "<group>"; };
 		AB69BD1E0A73C36100F3DCB8 /* rts.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rts.c; sourceTree = "<group>"; };
 		AB69BD1F0A73C36100F3DCB8 /* sector.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = sector.c; sourceTree = "<group>"; };
-		AB69BD340A73C3EC00F3DCB8 /* startwin.game.nib */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; path = startwin.game.nib; sourceTree = "<group>"; };
+		AB69BD340A73C3EC00F3DCB8 /* startwin.game.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = startwin.game.xib; sourceTree = "<group>"; };
 		AB69BD500A73C45700F3DCB8 /* engine.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = engine.xcodeproj; path = ../jfbuild/xcode/engine.xcodeproj; sourceTree = SOURCE_ROOT; };
 		AB7AF6141BE46EDC00935B15 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
 		AB7EA5DA2B76550500F0EEA3 /* version.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = version.c; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -307,7 +307,7 @@
 		ABD769300A73CE6D006C27C1 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = /System/Library/Frameworks/AppKit.framework; sourceTree = "<absolute>"; };
 		ABD7695E0A73D116006C27C1 /* Build Editor for JFDuke3D.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Build Editor for JFDuke3D.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		ABD769600A73D116006C27C1 /* Build Editor-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Build Editor-Info.plist"; sourceTree = "<group>"; };
-		ABD769700A73D164006C27C1 /* startwin.editor.nib */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; path = startwin.editor.nib; sourceTree = "<group>"; };
+		ABD769700A73D164006C27C1 /* startwin.editor.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = startwin.editor.xib; sourceTree = "<group>"; };
 		ABD769740A73D17A006C27C1 /* astub.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = astub.c; sourceTree = "<group>"; };
 		ABF3C30E10188C8C00233700 /* _functio.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = _functio.h; sourceTree = "<group>"; };
 		ABF3C30F10188C8C00233700 /* _rts.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = _rts.h; sourceTree = "<group>"; };
@@ -479,7 +479,7 @@
 			children = (
 				ABCA1DC3259084820093F3F5 /* JFDuke3D.entitlements */,
 				AB69BD080A73C21E00F3DCB8 /* JFDuke3D-Info.plist */,
-				AB69BD340A73C3EC00F3DCB8 /* startwin.game.nib */,
+				AB69BD340A73C3EC00F3DCB8 /* startwin.game.xib */,
 				AB7AF6141BE46EDC00935B15 /* Images.xcassets */,
 			);
 			name = xcode;
@@ -538,7 +538,7 @@
 			children = (
 				ABCA1DC2259084770093F3F5 /* Build Editor for JFDuke3D.entitlements */,
 				ABD769600A73D116006C27C1 /* Build Editor-Info.plist */,
-				ABD769700A73D164006C27C1 /* startwin.editor.nib */,
+				ABD769700A73D164006C27C1 /* startwin.editor.xib */,
 			);
 			name = xcode;
 			sourceTree = "<group>";
@@ -735,7 +735,7 @@
 			files = (
 				ABD2DF2621A582F500BDB555 /* gamecontrollerdb.txt in Resources */,
 				AB7AF6151BE46EDC00935B15 /* Images.xcassets in Resources */,
-				AB69BD370A73C3EC00F3DCB8 /* startwin.game.nib in Resources */,
+				AB69BD370A73C3EC00F3DCB8 /* startwin.game.xib in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -745,7 +745,7 @@
 			files = (
 				ABD2DF2721A582FD00BDB555 /* gamecontrollerdb.txt in Resources */,
 				AB30FFF81BE47EBF00FACA0E /* Images.xcassets in Resources */,
-				ABD769730A73D164006C27C1 /* startwin.editor.nib in Resources */,
+				ABD769730A73D164006C27C1 /* startwin.editor.xib in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
